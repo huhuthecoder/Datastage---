@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+  <product>
+    <code>PROD-A001</code>
+    <name>製品A</name>
+    <category>電子機器</category>
+    <price>1500</price>
+    <stock>100</stock>
+  </product>
+  <product>
+    <code>PROD-B002</code>
+    <name>製品B</name>
+    <category>機械部品</category>
+    <price>3200</price>
+    <stock>50</stock>
+  </product>
+  <product>
+    <code>PROD-C003</code>
+    <name>製品C</name>
+    <category>消耗品</category>
+    <price>2800</price>
+    <stock>200</stock>
+  </product>
+</products>

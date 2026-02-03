@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+  <product>
+    <product_id>P001</product_id>
+    <product_name>高性能サーバー</product_name>
+    <category>IT機器</category>
+    <unit_price>150000</unit_price>
+    <supplier>東京電子</supplier>
+  </product>
+  <product>
+    <product_id>P002</product_id>
+    <product_name>ネットワークスイッチ</product_name>
+    <category>IT機器</category>
+    <unit_price>80000</unit_price>
+    <supplier>大阪通信</supplier>
+  </product>
+  <product>
+    <product_id>P003</product_id>
+    <product_name>オフィスチェア</product_name>
+    <category>オフィス家具</category>
+    <unit_price>45000</unit_price>
+    <supplier>名古屋家具</supplier>
+  </product>
+  <product>
+    <product_id>P004</product_id>
+    <product_name>複合機</product_name>
+    <category>OA機器</category>
+    <unit_price>250000</unit_price>
+    <supplier>福岡OA</supplier>
+  </product>
+  <product>
+    <product_id>P005</product_id>
+    <product_name>会議用テーブル</product_name>
+    <category>オフィス家具</category>
+    <unit_price>120000</unit_price>
+    <supplier>名古屋家具</supplier>
+  </product>
+</products>
